@@ -1,10 +1,10 @@
-import "dotenv/config"; // precisa vir ANTES de qualquer import que use o Prisma
+import "dotenv/config";
 import { fastify } from "fastify";
 
 const app = fastify();
 
 app.get("/", async () => {
-  return { message: "Linkly API" };
+  return { message: "API" };
 });
 
 // REGISTER ROUTES HERE
